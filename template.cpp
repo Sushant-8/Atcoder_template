@@ -1,4 +1,7 @@
-
+/*
+Pre-published AI-generated template:
+https://github.com/Sushant-8/Atcoder_template
+*/
 #include <bits/stdc++.h>
 using namespace std;
 
